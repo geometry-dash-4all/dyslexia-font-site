@@ -1,36 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Support — Dyslexia Font: Focus Reader for Safari</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support &amp; Safari Setup — Dyslexia Font: Focus Reader</title>
+  <meta name="description" content="Setup guide and customer support for Dyslexia Font: Focus Reader for Safari on Mac, iPhone, and iPad." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/dyslexia-font-site/support.html" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html">
-        <img src="icon.png" alt="Dyslexia Font: Focus Reader icon" class="brand-img">
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="Dyslexia Font icon" />
         <span>Dyslexia Font</span>
       </a>
       <nav class="nav-links">
-        <a href="index.html">Home</a>
-        <a href="support.html">Support</a>
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="./">Home</a>
+        <a href="./#sandbox-tool">Live Sandbox</a>
+        <a href="support.html" class="active">Support</a>
+        <a href="privacy.html">Privacy</a>
       </nav>
-    </div>
-  </header>
+    </header>
+  </div>
 
-  <main class="section">
-    <div class="container prose">
-      <h1>Dyslexia Font: Focus Reader — Support &amp; Setup</h1>
-      <p>Follow these quick steps to turn on <strong>Dyslexia Font: Focus Reader (v1.2.0)</strong> in Safari on Mac, iPhone, or iPad, or open a support ticket anytime.</p>
+  <main class="wrap">
+    <div class="prose-card" id="install">
+      <h1>Support &amp; Quick Setup</h1>
+      <p>Follow these quick steps to turn on <strong>Dyslexia Font: Focus Reader (v1.2.0)</strong> in Safari on Mac, iPhone, or iPad, or open a support request anytime.</p>
 
       <h2>Enable in Safari on Mac</h2>
       <ol>
         <li>Open <strong>Dyslexia Font</strong> from your Applications folder and select the <strong>Safari Setup</strong> tab.</li>
         <li>Click <strong>Open Safari Extension Settings</strong> and enable the checkbox beside <strong>Dyslexia Font: Focus Reader</strong>.</li>
-        <li>Allow website access so bundled offline OpenDyslexic &amp; Atkinson Hyperlegible fonts, Focus Bold Anchors, pastel tints, and the Focus Mask / Highlight Bar Reading Ruler activate smoothly on any webpage.</li>
+        <li>Allow website access so bundled offline OpenDyslexic &amp; Atkinson Hyperlegible fonts, Focus Bold Anchors, soft tints, and the Spotlight Mask Reading Ruler activate smoothly on any webpage.</li>
       </ol>
 
       <h2>Enable in Safari on iPhone &amp; iPad</h2>
@@ -38,7 +42,7 @@
         <li>Open <strong>Settings → Apps → Safari → Extensions</strong>.</li>
         <li>Tap <strong>Dyslexia Font: Focus Reader</strong> and switch <strong>Allow Extension</strong> ON.</li>
         <li>Under Permissions, choose <strong>Allow</strong> for All Websites (or select specific reading sites).</li>
-        <li>In Safari, tap the Extensions icon in the address bar anytime to choose bundled OpenDyslexic or Atkinson Hyperlegible fonts, tune Focus Bold Anchors, switch Focus Mask vs. Highlight Bar, or send an article straight to the Offline Focus Reader app.</li>
+        <li>In Safari, tap the Extensions icon in the address bar anytime to choose bundled OpenDyslexic or Atkinson Hyperlegible fonts, tune Focus Bold Anchors, enable Spotlight Mask, or open an article in the Native Comfort Reader Studio.</li>
       </ol>
 
       <h2>Keyboard Shortcut (macOS Safari)</h2>
@@ -47,35 +51,41 @@
       </ul>
 
       <h2>Frequently Asked Questions</h2>
-      <h3>Are OpenDyslexic and Atkinson Hyperlegible really bundled offline?</h3>
-      <p>Yes. Starting in v1.1.0, official SIL Open Font License (SIL-OFL) builds of <strong>OpenDyslexic</strong> (Regular &amp; Bold, by Abbie Gonzalez) and <strong>Atkinson Hyperlegible</strong> (Regular &amp; Bold, by Braille Institute) are bundled locally inside both the Safari Web Extension and the native SwiftUI companion app. Zero external font servers or internet connections are required.</p>
+      <div class="prose-list-row">
+        <h3>Are OpenDyslexic and Atkinson Hyperlegible bundled offline?</h3>
+        <p>Yes. Official SIL Open Font License (SIL-OFL) builds of <strong>OpenDyslexic</strong> (Regular &amp; Bold) and Braille Institute <strong>Atkinson Hyperlegible</strong> (Regular &amp; Bold) are bundled locally inside both the Safari Web Extension and the native SwiftUI companion app. Zero external font CDNs are required.</p>
+      </div>
 
-      <h3>What is the difference between Focus Mask and Highlight Bar?</h3>
-      <p><strong>Focus Mask</strong> softly dims everything above and below your active reading band to eliminate visual crowding and distraction. <strong>Highlight Bar</strong> tracks your active line with a translucent tinted band without darkening surrounding paragraphs.</p>
+      <div class="prose-list-row">
+        <h3>What is the difference between Spotlight Mask and Highlight Bar?</h3>
+        <p><strong>Spotlight Mask</strong> softly dims everything above and below your active reading band to eliminate visual crowding. Turn Spotlight Mask off to switch to a translucent <strong>Highlight Bar</strong> that tracks your active line without darkening surrounding paragraphs.</p>
+      </div>
 
-      <h3>Do Focus Bold Anchors modify code blocks, forms, or accents?</h3>
-      <p>No. Focus Bold Anchors automatically skip <code>&lt;code&gt;</code>, <code>&lt;pre&gt;</code>, inputs, textareas, and editable fields, preserve Vietnamese and European combining diacritics intact, and restore every original text node cleanly when turned off.</p>
+      <div class="prose-list-row">
+        <h3>Do Focus Bold Anchors modify code blocks, inputs, or diacritics?</h3>
+        <p>No. Focus Bold Anchors automatically skip <code>&lt;code&gt;</code>, <code>&lt;pre&gt;</code>, inputs, textareas, and editable fields, preserve Vietnamese and European combining diacritics intact, and restore every original text node cleanly when turned off.</p>
+      </div>
 
-      <h3>How does Synced Read-Aloud TTS work?</h3>
-      <p>Click <strong>Play</strong> in the Safari extension popup (or right-click selected text → <em>Read Selection in Focus Reader</em> on Mac) to hear the article or selection read aloud at <code>0.7×–1.8×</code> speed while live sentence and word highlights guide your Reading Ruler. Inside the native Focus Reader app, offline <code>AVSpeechSynthesizer</code> playback highlights each spoken word in real time.</p>
-
-      <h3>How does "Send Article to Offline Focus Reader" work?</h3>
-      <p>Click <strong>Send Article to Offline Focus Reader</strong> in the Safari extension popup to extract the clean article title and text locally on your device and open it directly inside the native Focus Reader app, where it is also saved to your offline Reading Library.</p>
+      <div class="prose-list-row">
+        <h3>How does Synced Read-Aloud TTS work?</h3>
+        <p>Open the <strong>Read Aloud</strong> tab and tap <strong>Read Page Aloud</strong> (or right-click selected text → <em>Read Selection in Focus Reader</em>) to listen at <code>0.7×–2.0×</code> speed with optional live word highlighting synced to your Reading Ruler. Inside the native Companion App, offline <code>AVSpeechSynthesizer</code> playback highlights each spoken word in real time.</p>
+      </div>
 
       <h2>Contact Support</h2>
-      <p>Have a question, accessibility suggestion, or bug report? Reach us directly on our official support tracker:<br>
-      <a href="https://github.com/geometry-dash-4all/dyslexia-font-site/issues/new" rel="noopener">Submit a Support Issue on GitHub →</a></p>
+      <p>Have a question, accessibility suggestion, or bug report? Reach us directly on our official support tracker:<br />
+      <a href="https://github.com/geometry-dash-4all/dyslexia-font-site/issues/new" rel="noopener"><strong>Submit a Support Issue on GitHub →</strong></a></p>
     </div>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2026 Dyslexia Font: Focus Reader for Safari</span>
-      <div class="footer-links">
-        <a href="index.html">Home</a>
+  <div class="wrap">
+    <footer class="site">
+      <div>
+        <a href="./">Home</a>
         <a href="privacy.html">Privacy Policy</a>
+        <a href="https://github.com/geometry-dash-4all/dyslexia-font-site/issues/new" rel="noopener">Support Tracker</a>
       </div>
-    </div>
-  </footer>
+      <div>© 2026 Dyslexia Font: Focus Reader.</div>
+    </footer>
+  </div>
 </body>
 </html>
